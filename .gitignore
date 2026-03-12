@@ -1,0 +1,8 @@
+universal-diagram-builder/node_modules/
+universal-diagram-builder/dist/
+universal-diagram-builder/.vite/
+universal-diagram-builder/src-tauri/target/
+universal-diagram-builder/src-tauri/.cargo/
+universal-diagram-builder/src-tauri/.rustup/
+universal-diagram-builder/src-tauri/.cargo-lock/
+

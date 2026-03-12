@@ -1,0 +1,5 @@
+export enum EdgeType {
+  RELATIONSHIP = "RELATIONSHIP",
+  FOREIGN_KEY = "FOREIGN_KEY"
+}
+

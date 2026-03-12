@@ -1,0 +1,20 @@
+[package]
+name = "universal-diagram-builder"
+version = "0.1.0"
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+
+[dependencies.tauri-plugin-shell]
+version = "2"
+features = ["shell-open"]
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
+
