@@ -16,6 +16,12 @@
   box-sizing: border-box;
 }
 
+html,
+body,
+#root {
+  height: 100%;
+}
+
 body {
   margin: 0;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
@@ -24,15 +30,10 @@ body {
   color: var(--text);
 }
 
-#root {
-  min-height: 100vh;
-}
-
 .app-shell {
   display: flex;
   flex-direction: column;
-  min-height: 100vh;
-  max-height: 100vh;
+  height: 100vh;
 }
 
 .toolbar {
@@ -87,18 +88,20 @@ body {
   box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.16);
 }
 
-.layout {
+.main-layout {
   flex: 1;
   display: flex;
   flex-direction: column;
-  max-height: calc(100vh - 48px);
+  height: calc(100vh - 48px);
 }
 
-.canvas-section {
+.canvas-container {
   flex: 1;
   min-height: 0;
   background: radial-gradient(circle at top left, #1f2937 0, #020617 55%);
   border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
 }
 
 .canvas-header {
@@ -126,7 +129,13 @@ body {
 }
 
 .canvas-inner {
-  height: calc(100% - 40px);
+  flex: 1;
+  min-height: 0;
+}
+
+.react-flow-wrapper {
+  width: 100%;
+  height: 100%;
 }
 
 .panel {

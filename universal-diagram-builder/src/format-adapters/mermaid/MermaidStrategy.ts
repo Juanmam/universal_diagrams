@@ -1,13 +1,10 @@
 import type { Diagram } from "../../types/Diagram";
 import type { DiagramFormatStrategy } from "../../diagram-engine/DiagramFormatStrategy";
+import { parseMermaidER } from "./MermaidERParser";
 
 export class MermaidStrategy implements DiagramFormatStrategy {
-  parse(_source: string): Diagram {
-    // placeholder – real Mermaid parsing will be implemented later
-    return {
-      nodes: [],
-      edges: []
-    };
+  parse(source: string): Diagram {
+    return parseMermaidER(source);
   }
 
   serialize(_diagram: Diagram): string {
